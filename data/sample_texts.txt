@@ -1,0 +1,3 @@
+Digital marketing uses SEO, social media, email marketing, and content strategy to grow business online.
+Keyword extraction helps marketers understand customer intent and improve campaigns.
+python -m spacy download en_core_web_sm
